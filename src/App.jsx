@@ -16,6 +16,7 @@ import Cronometro from "./components/Cronometro";
 import Warning from "./components/Warning";
 import StyleToggler from "./components/StyleToggler";
 import MovingDot from "./components/MovingDot";
+import ScoreBoard from "./components/ScoreBoard";
 
 const ejemplos = [
     {
@@ -102,6 +103,11 @@ const ejemplos = [
         id: "movingDot",
         titulo: "Moving dot",
         componente: <MovingDot/>,
+    },
+    {
+        id: "scoreBoard",
+        titulo: "Score Board",
+        componente: <ScoreBoard/>,
     },
 ];
 
