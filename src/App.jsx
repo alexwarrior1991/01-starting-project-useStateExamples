@@ -15,6 +15,7 @@ import Galeria from "./components/Galeria";
 import Cronometro from "./components/Cronometro";
 import Warning from "./components/Warning";
 import StyleToggler from "./components/StyleToggler";
+import MovingDot from "./components/MovingDot";
 
 const ejemplos = [
     {
@@ -96,6 +97,11 @@ const ejemplos = [
         id: "style-toggler",
         titulo: "Style Toggler",
         componente: <StyleToggler/>,
+    },
+    {
+        id: "movingDot",
+        titulo: "Moving dot",
+        componente: <MovingDot/>,
     },
 ];
 
